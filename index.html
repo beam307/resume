@@ -1,567 +1,328 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ko">
 <head>
   <meta charset="utf-8">
-  <meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
-  <meta name="viewport"
-    content="user-scalable=no,initial-scale=1.0,maximum-scale=1.0,minimum-scale=1.0,width=device-width">
-  <meta name="description" content="이력서 봐주셔서 감사합니다."/>
-  <meta property="og:url" content="https://beam307.github.io/resume/"/>
-  <meta property="og:title" content="이것은 김찬희 이력서"/>
-  <meta property="og:description" content="이력서 봐주셔서 감사합니다."/>
-  <meta property="og:image" content="https://beam307.github.io/resume/img/profile.jpg"/>
-  <meta property="og:type" content="website"/>
-  <title>이것은 찬희의 이력서</title>
-  <link rel="icon" type="image/x-icon" href="https://github.githubassets.com/favicon.ico">
-  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css">
-  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.7.2/css/all.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>김찬희 이력서 | AI 서비스 개발자</title>
+  <meta name="description" content="AI 서비스 개발자 김찬희의 이력서입니다. 바이오북의 기업 검색 RAG 챗봇과 포스텔러의 실시간 AI 운세 상담 서비스를 개발했습니다.">
+  <meta property="og:url" content="https://beam307.github.io/resume/">
+  <meta property="og:title" content="김찬희 | AI 서비스 개발자">
+  <meta property="og:description" content="바이오북 기업 검색 RAG 챗봇과 포스텔러 AI 실시간 채팅을 개발했습니다.">
+  <meta property="og:image" content="https://beam307.github.io/resume/img/profile.jpg">
+  <meta property="og:type" content="profile">
   <link rel="stylesheet" href="css/main.css">
-  <link
-    href="https://fonts.googleapis.com/css?family=Noto+Sans+KR:300,400,500,700|Parisienne&amp;display=swap&amp;subset=korean"
-    rel="stylesheet">
-
-  <!-- Google tag (gtag.js) -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-SPKKQQDXN0"></script>
   <script>
+    if (location.hostname === 'beam307.github.io') {
+      const analytics = document.createElement('script');
+      analytics.src = 'https://www.googletagmanager.com/gtag/js?id=G-SPKKQQDXN0';
+      document.head.append(analytics);
       window.dataLayer = window.dataLayer || [];
-
-      function gtag() {
-          dataLayer.push(arguments);
-      }
-
+      function gtag() { dataLayer.push(arguments); }
       gtag('js', new Date());
-
       gtag('config', 'G-SPKKQQDXN0');
+    }
   </script>
 </head>
 <body>
-<div class="container resume">
-  <div class="row flex">
-    <div class="col-sm-3 text-center">
-      <img src="img/profile.jpg" alt="이력서 사진" class="img-fluid img-thumbnail profile-img">
-    </div>
-    <div class="col-sm-9 information">
-      <div class="row name">
-        <h1 class="title-name">김찬희</h1>
+  <main class="wrap">
+    <header class="intro" id="intro">
+      <div>
+        <h1>김찬희 <span lang="en">Chanhee Kim</span></h1>
+        <p class="title">AI 서비스 개발자</p>
       </div>
-      <div class="row mb-10">
-        <div class="col-xs-1 text-center"><i class="fa fa-envelope"></i></div>
-        <div class="col-xs-10"><a class="english link" href="mailto:beam307@naver.com" target="_blank">beam307@naver.com</a>
+      <img class="portrait" src="img/profile.jpg" width="246" height="319" alt="김찬희">
+      <p class="bio">기획부터 출시와 운영까지, <span>팀과 함께 서비스를 만드는 개발자입니다.</span></p>
+      <address class="contact" aria-label="연락처와 프로필">
+        <a href="mailto:beam307@naver.com">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <rect x="2" y="4" width="20" height="16" rx="3"/>
+            <path d="m3 6 9 7 9-7"/>
+          </svg>
+          beam307@naver.com
+        </a>
+        <a href="https://github.com/beam307" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M9 22v-4c-3.2 1.1-4-.9-4.5-2L3 15M15 22v-4a3 3 0 0 0-.8-2.3c3.3-.4 6.8-1.6 6.8-7A5.1 5.1 0 0 0 19.5 5c.3-1 .3-2.2-.1-3.2-1.7 0-3.2.9-4 1.5a14 14 0 0 0-6.8 0c-.8-.6-2.3-1.5-4-1.5A5 5 0 0 0 4.5 5 5.1 5.1 0 0 0 3 8.7c0 5.4 3.5 6.6 6.8 7A3 3 0 0 0 9 18"/>
+          </svg>
+          GitHub<span class="print-only"> / beam307</span>
+          <svg class="external" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M4 4h8v8"/></svg>
+        </a>
+        <a href="https://www.linkedin.com/in/chanhee-k-4037612a3/" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <rect x="2" y="2" width="20" height="20" rx="4"/>
+            <path d="M7 10v7M7 7h.1m4.4 10v-7m0 3a3 3 0 1 1 6 0v4" stroke-width="2.2"/>
+          </svg>
+          LinkedIn<span class="print-only"> / chanhee-k-4037612a3</span>
+          <svg class="external" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M4 4h8v8"/></svg>
+        </a>
+      </address>
+    </header>
+
+    <section aria-labelledby="experience">
+      <h2 class="section-title" id="experience">경력</h2>
+      <article class="job" id="biobook">
+        <header class="position">
+          <h3>바이오북 <span>IT개발팀장</span></h3>
+          <p class="dates"><time datetime="2026-05">2026.05</time> – 현재</p>
+        </header>
+        <p class="job-summary">바이오 기업을 위한 파트너링 웹과 API, 관리자 화면, RAG 챗봇을 동시에 개발했습니다.</p>
+        <p class="job-summary">Herdr에서 구현, 코드 리뷰, 테스트를 각각 다른 AI 에이전트에 맡겨 개발 과정의 반복 작업을 자동화했습니다.</p>
+
+        <section class="project">
+          <header class="project-heading">
+            <h4>바이오 기업 검색 RAG 챗봇</h4>
+            <p class="stack">OpenAI API · pgvector · OCR · React</p>
+            <p class="dates">2026.12</p>
+          </header>
+          <p>기업 프로필과 소개서를 바탕으로 협력사와 투자사를 추천하는 RAG 챗봇을 개발했습니다.</p>
+          <p>스캔한 소개서도 검색할 수 있도록 OCR로 본문을 추출하고 OpenAI 임베딩 모델로 문서를 색인했습니다.</p>
+          <p>기업마다 같은 기술을 다르게 표현해도 찾을 수 있도록 키워드와 벡터를 결합한 하이브리드 검색을 구현했습니다.</p>
+          <p>추천한 기업이 검색 조건에 맞는지 원문과 대조하고 답변에 근거 문장과 PDF 쪽수를 표시했습니다.</p>
+        </section>
+        <section class="project">
+          <header class="project-heading">
+            <h4>바이오북 오피스</h4>
+            <p class="stack">React Native · Expo · Electron</p>
+            <p class="dates">2026.12 – 현재</p>
+          </header>
+          <p>전자결재, 휴가 신청, 일정 공유, 사내 메신저를 한곳에 모은 그룹웨어를 개발하고 있습니다.</p>
+          <p>모바일과 웹에서 화면 코드를 공유하기 위해 Expo를 선택하고, Electron으로 데스크톱 앱을 만들었습니다.</p>
+        </section>
+        <section class="project">
+          <header class="project-heading">
+            <h4>바이오북 미디어</h4>
+            <p class="stack">Next.js · Tiptap · OpenAI API</p>
+          </header>
+          <dl class="phases">
+            <div>
+              <dt>2차 개편 <span class="dates">2026.12</span></dt>
+              <dd>
+                <p>국문판과 영문판을 분리하고 각 홈 화면에 언어별 실시간 인기 기사를 보여 줬습니다.</p>
+                <p>편집자가 다듬은 번역을 보존하기 위해 영문판이 없는 기사만 자동 번역했습니다.</p>
+              </dd>
+            </div>
+            <div>
+              <dt>초기 구축 <span class="dates">2026.07 – 2026.09</span></dt>
+              <dd>
+                <p>바이오 전문 뉴스 사이트에 기사 검색, 브리핑, 주간 인기 기사 기능을 만들었습니다.</p>
+                <p>기자가 직접 기사를 쓰고 홈에 배치할 수 있도록 Tiptap 기반 편집기를 개발했습니다.</p>
+              </dd>
+            </div>
+          </dl>
+        </section>
+        <section class="project">
+          <header class="project-heading">
+            <h4>바이오북 파트너링 플랫폼</h4>
+            <p class="stack">React · Next.js · NestJS · PostgreSQL</p>
+          </header>
+          <dl class="phases">
+            <div>
+              <dt>웹 개편 <span class="dates">2026.10 – 2026.12</span></dt>
+              <dd>
+                <p>React 웹과 NestJS API를 분리하고 관리자 화면에 기업별 접근 권한을 적용했습니다.</p>
+                <p>파트너링 워크스페이스(PWS)에 기업별 미팅 이력과 후속 업무 보드를 연결했습니다.</p>
+              </dd>
+            </div>
+            <div>
+              <dt>프로토타입 오픈 <span class="dates">2026.05 – 2026.08</span></dt>
+              <dd>
+                <p>기업 검색과 미팅 예약을 지원하는 파트너링 웹과 API를 개발해 공개했습니다.</p>
+                <p>온라인 미팅을 위해 Amazon Chime SDK로 화상회의와 화면 공유를 구현했습니다.</p>
+              </dd>
+            </div>
+          </dl>
+        </section>
+      </article>
+
+      <article class="job" id="previous">
+        <header class="position">
+          <h3>운칠기삼 <span>프론트엔드 리드</span></h3>
+          <p class="dates"><time datetime="2019-04">2019.04</time> – <time datetime="2026-05">2026.05</time></p>
+        </header>
+        <p class="job-summary">운세 API 개발로 시작해 포스텔러 프론트엔드 팀을 이끌고 한국어·일본어·영어 앱을 운영했습니다.</p>
+
+        <section class="project">
+          <header class="project-heading">
+            <h4>포스텔러 백오피스 개편</h4>
+            <p class="stack">Next.js · Ant Design · Prisma</p>
+            <p class="dates">2024.06 – 2026.05</p>
+          </header>
+          <p>운영팀과 요구사항을 정리하고 백오피스 설계부터 개발, 배포까지 혼자 맡았습니다.</p>
+          <p>화면마다 같은 기능을 다시 만들지 않도록 Ant Design으로 공통 컴포넌트를 개발했습니다.</p>
+        </section>
+        <section class="project">
+          <header class="project-heading">
+            <h4>포스텔러 앱 운영</h4>
+            <p class="stack">Ionic · Capacitor · Angular · React</p>
+            <p class="dates">2021.09 – 2026.05</p>
+          </header>
+          <p>한국어·일본어·영어 앱의 온보딩과 선물하기, 택일 캘린더를 개발했습니다.</p>
+          <p>Capacitor로 기기별 기능을 연동하고 Android와 iOS 앱의 빌드와 배포를 맡았습니다.</p>
+        </section>
+        <section class="project">
+          <header class="project-heading">
+            <h4>포스텔러 상담소 백오피스</h4>
+            <p class="stack">Next.js · Tailwind CSS · AWS</p>
+            <p class="dates">2025.04 – 2025.06</p>
+          </header>
+          <p>2인 팀에서 상담소 운영 화면 설계와 서버 API 개발을 주도했습니다.</p>
+          <p>운영자별로 접근 범위를 구분하기 위해 Next.js 미들웨어에 인증과 권한 검사를 적용했습니다.</p>
+        </section>
+        <section class="project">
+          <header class="project-heading">
+            <h4>영문 앱 개편</h4>
+            <p class="stack">Ionic React · Capacitor</p>
+            <p class="dates">2024.01 – 2024.04</p>
+          </header>
+          <p>프론트엔드 개발자 3명을 이끌고 요구사항 분석과 설계, 코드 리뷰를 진행했습니다.</p>
+          <p>모듈 간 결합도를 낮추기 위해 Angular의 의존성 주입 방식을 React에 적용했습니다.</p>
+        </section>
+        <section class="project">
+          <header class="project-heading">
+            <h4>영문 출생 차트</h4>
+            <p class="stack">React · react-konva · Cypress</p>
+            <p class="dates">2023.10 – 2024.01</p>
+          </header>
+          <p>출생 정보를 점성술 차트로 보여 주는 영문 웹을 설계부터 배포까지 혼자 맡았습니다.</p>
+          <p>react-konva로 차트를 그렸고, 리팩터링 후에도 주요 기능을 검증하도록 Cypress로 E2E 테스트를 작성했습니다.</p>
+        </section>
+        <section class="project">
+          <header class="project-heading">
+            <h4><a href="https://ai.forceteller.com/" target="_blank" rel="noopener noreferrer">포스텔러 AI 실시간 채팅 <svg class="external" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M4 4h8v8"/></svg></a></h4>
+            <p class="stack">GPT · LangChain · NestJS · Phaser</p>
+            <p class="dates">2023.04 – 2023.09</p>
+          </header>
+          <p>NestJS 서버에 LangChain과 GPT API를 연동해 실시간 운세 상담 챗봇을 개발했습니다.</p>
+          <p>양방향 대화를 위해 SSE를 Socket.IO로 바꾸고 Phaser로 캐릭터 움직임을 구현했습니다.</p>
+          <p>백오피스에서 작성한 JavaScript를 서버에서 실행해 재배포 없이 운세 로직을 바꿀 수 있게 했습니다.</p>
+        </section>
+        <section class="project">
+          <header class="project-heading">
+            <h4>영문 앱 React 전환</h4>
+            <p class="stack">Ionic Angular · Ionic React · Storybook</p>
+            <p class="dates">2022.08 – 2023.03</p>
+          </header>
+          <p>Angular 앱을 React로 옮기면서 팀원들이 각자 맡은 기능을 독립적으로 개발할 수 있게 모듈을 나눴습니다.</p>
+          <p>여러 화면에서 쓰는 UI는 공통 컴포넌트로 만들고 Storybook에 정리했습니다.</p>
+        </section>
+        <section class="project">
+          <header class="project-heading">
+            <h4>포스텔러 PRO 만세력</h4>
+            <p class="stack">React · Firebase · Vite</p>
+            <p class="dates">2022.04 – 2022.07</p>
+          </header>
+          <p>만세력 웹을 단독 개발하고 Firebase로 소셜 로그인을 구현했습니다.</p>
+          <p>다른 웹 서비스에서도 같은 UI를 쓸 수 있도록 공통 컴포넌트를 모노레포 패키지로 분리했습니다.</p>
+        </section>
+        <section class="project">
+          <header class="project-heading">
+            <h4>포스텔러 PRO API</h4>
+            <p class="stack">Java · Spring Boot</p>
+            <p class="dates">2022.05</p>
+          </header>
+          <p>출생 도시를 검색하고 사주 프로필을 저장·조회하는 API를 개발했습니다.</p>
+          <p>출생 시각을 정확히 보정할 수 있도록 도시별 시차와 서머타임 정보를 제공했습니다.</p>
+        </section>
+        <section class="project">
+          <header class="project-heading">
+            <h4>영문 앱 출시</h4>
+            <p class="stack">Ionic · Angular · i18n</p>
+            <p class="dates">2021.06 – 2021.08</p>
+          </header>
+          <p>궁합 매칭과 운세 결과 화면을 개발하고 영문 앱의 빌드·배포 환경을 구축했습니다.</p>
+          <p>한국어·일본어·영어 앱에서 같은 컴포넌트를 쓰도록 다국어 처리를 적용했습니다.</p>
+        </section>
+        <section class="project">
+          <header class="project-heading">
+            <h4>한국·일본 웹 개편</h4>
+            <p class="stack">React · Material UI · Recoil</p>
+            <p class="dates">2021.03 – 2021.05</p>
+          </header>
+          <p>한국과 일본 웹에서 운세를 선택하고 계산 결과를 확인하는 화면을 개발했습니다.</p>
+          <p>긴 목록도 부드럽게 탐색할 수 있도록 메인 화면에 무한 스크롤과 가상 스크롤을 적용했습니다.</p>
+        </section>
+        <section class="project">
+          <header class="project-heading">
+            <h4>운세 서비스 API</h4>
+            <p class="stack">Spring Boot · JPA · MySQL</p>
+            <p class="dates">2019.04 – 2020.12</p>
+          </header>
+          <p>Spring Boot로 프리미엄 운세 목록 API를 만들고 Swagger로 사용법을 문서화했습니다.</p>
+          <p>사용자가 관련 운세를 찾기 쉽도록 공통 태그가 많은 콘텐츠를 먼저 추천했습니다.</p>
+        </section>
+        <section class="project">
+          <header class="project-heading">
+            <h4>운세 웹·백오피스</h4>
+            <p class="stack">Vue · Angular · Express</p>
+            <p class="dates">2019.04 – 2020.04</p>
+          </header>
+          <p>쿠폰과 프로모션 페이지를 개발하고 다국어 운세 웹에 서버 사이드 렌더링을 적용했습니다.</p>
+          <p>배포 단계를 줄이기 위해 백오피스 화면과 서버를 한 번에 배포하도록 바꿨습니다.</p>
+        </section>
+      </article>
+
+      <article class="job">
+        <header class="position">
+          <h3>더순 <span>선임연구원</span></h3>
+          <p class="dates"><time datetime="2018-06">2018.06</time> – <time datetime="2019-03">2019.03</time></p>
+        </header>
+
+        <section class="project">
+          <header class="project-heading">
+            <h4>철거 파트너스 앱</h4>
+            <p class="stack">Ionic · Angular · Spring MVC</p>
+          </header>
+          <p>철거업체용 앱과 서버 API를 혼자 개발하고 iOS와 Android 앱을 출시했습니다.</p>
+          <p>두 운영체제에서 코드를 공유하기 위해 익숙한 Ionic을 선택하고 푸시 알림과 인앱 결제를 구현했습니다.</p>
+        </section>
+        <section class="project">
+          <header class="project-heading">
+            <h4>철거 중개 플랫폼</h4>
+            <p class="stack">Spring MVC · MySQL · XPay</p>
+          </header>
+          <p>고객과 철거업체를 연결하는 중개 서비스를 기획하고 Spring MVC로 웹과 REST API를 개발했습니다.</p>
+          <p>고객이 웹에서 철거 비용을 결제할 수 있도록 XPay를 연동했습니다.</p>
+        </section>
+      </article>
+
+      <article class="job">
+        <header class="position">
+          <h3>서윤소프트 <span>백엔드 개발자</span></h3>
+          <p class="dates"><time datetime="2018-03">2018.03</time> – <time datetime="2018-06">2018.06</time></p>
+        </header>
+        <p>jsoup과 Selenium으로 LH와 한국도로공사 등 공공기관의 입찰 공고와 개찰 결과를 수집했습니다.</p>
+        <p>기관마다 다른 형식의 데이터를 일괄 처리하기 위해 Spring Batch로 가공 작업을 자동화했습니다.</p>
+      </article>
+    </section>
+
+    <section id="background" aria-labelledby="background-title">
+      <h2 class="section-title" id="background-title">기술·학력·자격</h2>
+      <dl class="info">
+        <div>
+          <dt>주요 기술</dt>
+          <dd>RAG, OpenAI API, LangChain, pgvector, TypeScript, React, Next.js, NestJS, PostgreSQL</dd>
         </div>
-      </div>
-      <div class="row mb-10">
-        <div class="col-xs-1 text-center"><i class="fa fa-mobile-alt"></i></div>
-        <div class="col-xs-10"><p>Please contact me by email</p></div>
-      </div>
-      <div class="row mb-10">
-        <div class="col-xs-1 text-center"><i class="fab fa-github"></i></div>
-        <div class="col-xs-10"><a class="english link" href="https://github.com/beam307" target="_blank">https://github.com/beam307</a>
+        <div>
+          <dt>학력</dt>
+          <dd>멀티미디어공학 학사 · 학점은행제 <span class="dates">2018.08 취득</span></dd>
         </div>
-      </div>
-      <div class="row mb-10">
-        <div class="col-xs-1 text-center"><i class="fas fa-map-marker-alt"></i></div>
-        <div class="col-xs-10"><p>경기도 성남시</p></div>
-      </div>
-      <div class="row mb-10">
-        <div class="col-xs-1 text-center"><i class="fas fa-birthday-cake"></i></div>
-        <div class="col-xs-10"><p>1991.06.28</p></div>
-      </div>
-      <div class="row">
-        <div class="col-xs-12">
-          <div class="alert alert-warning motto" role="alert">
-            <p>코딩하는 개발자가 아닌 서비스를 만드는 개발자</p>
-          </div>
+        <div>
+          <dt>교육</dt>
+          <dd>비트교육센터 Java 과정 수료 <span class="dates">2017.08 – 2018.02</span></dd>
         </div>
-      </div>
-    </div>
-  </div>
-  <hr>
-  <div class="row mt-20 flex">
-    <div class="col-sm-3 text-right">
-      <h1 class="title">INTRODUCE</h1>
-    </div>
-    <div class="col-sm-9">
-      <p>만 7년 간의 웹 개발 경력을 보유한 프론트엔드 개발자입니다.</p>
-      <p>처음 2년간 Java, Spring 기반 백엔드 개발을 경험한 후, 프론트엔드로 전향하여 서비스 중심의 개발을 하고 있습니다.</p>
-      <p>플랫폼 구축부터 서비스 론칭까지 했으며 매출 증대에 기여했으며, 크로스 플랫폼 앱 제작 및 배포 경험도 있습니다.</p>
-      <p>현재는 팀을 리드하고 다른 팀과 소통하며 요구사항을 잘 정리하고 함께 해결해 나가는 개발자입니다.</p>
-    </div>
-  </div>
-  <hr>
-  <div class="row mt-20">
-    <div class="col-sm-3 text-right tooltip-div">
-      <span class="title">SKILLS</span>
-    </div>
-  </div>
-  <div class="row skill">
-    <div class="col-sm-12 gap-20">
-      <div class="row flex">
-        <div class="col-sm-3 text-right">
-          <h2 class="sub-title">Languages</h2>
+        <div>
+          <dt>자격증</dt>
+          <dd>정보처리기사</dd>
         </div>
-        <div class="col-sm-9">
-          <div class="col-xs-12 col-sm-4">
-            <ul>
-              <li><p>Javascript</p></li>
-              <li><p>Typescript</p></li>
-            </ul>
-          </div>
-          <div class="col-xs-12 col-sm-4">
-            <ul>
-              <li><p>Java</p></li>
-              <li><p>Kotlin</p></li>
-            </ul>
-          </div>
-          <div class="col-xs-12 col-sm-4">
-            <ul>
-              <li><p>HTML/CSS</p></li>
-            </ul>
-          </div>
-        </div>
-      </div>
-      <hr class="skill"/>
-      <div class="row flex">
-        <div class="col-sm-3 text-right">
-          <h2 class="sub-title">Frameworks & Libraries</h2>
-        </div>
-        <div class="col-sm-9">
-          <div class="col-xs-12 col-sm-4">
-            <ul>
-              <li><p>React</p></li>
-              <li><p>Angular</p></li>
-              <li><p>Vue</p></li>
-            </ul>
-          </div>
-          <div class="col-xs-12 col-sm-4">
-            <ul>
-              <li><p>Next.js</p></li>
-              <li><p>Ionic(Capacitor)</p></li>
-              <li><p>NestJS</p></li>
-            </ul>
-          </div>
-          <div class="col-xs-12 col-sm-4">
-            <ul>
-              <li><p>Spring Boot</p></li>
-              <li><p>Express.js</p></li>
-            </ul>
-          </div>
-        </div>
-      </div>
-      <hr class="skill"/>
-      <div class="row flex">
-        <div class="col-sm-3 text-right">
-          <h2 class="sub-title">Infrastructure & Databases</h2>
-        </div>
-        <div class="col-sm-9">
-          <div class="col-xs-12 col-sm-4">
-            <ul>
-              <li><p>MySQL</p></li>
-              <li><p>AWS</p></li>
-            </ul>
-          </div>
-          <div class="col-xs-12 col-sm-4">
-            <ul>
-              <li><p>Redis</p></li>
-              <li><p>Nginx</p></li>
-            </ul>
-          </div>
-        </div>
-      </div>
-      <hr class="skill"/>
-      <div class="row flex">
-        <div class="col-sm-3 text-right">
-          <h2 class="sub-title">ETC</h2>
-        </div>
-        <div class="col-sm-9">
-          <div class="col-xs-12 col-sm-4">
-            <ul>
-              <li><p>Git</p></li>
-              <li><p>WebSocket</p></li>
-            </ul>
-          </div>
-          <div class="col-xs-12 col-sm-4">
-            <ul>
-              <li><p>oAuth2</p></li>
-              <li><p>Sentry</p></li>
-            </ul>
-          </div>
-          <div class="col-xs-12 col-sm-4">
-            <ul>
-              <li><p>Cypress</p></li>
-              <li><p>MonoRepo</p></li>
-            </ul>
-          </div>
-        </div>
-      </div>
+      </dl>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <a href="mailto:beam307@naver.com">beam307@naver.com</a>
+      <a href="#intro">맨 위로 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20V4m-7 7 7-7 7 7"/></svg></a>
     </div>
-  </div>
-  <hr class="next none">
-  <div class="row mt-20">
-    <div class="col-sm-3 text-right">
-      <h1 class="title">EXPERIENCE</h1>
-    </div>
-  </div>
-  <div class="row experience">
-    <div class="col-sm-12">
-      <div class="row flex">
-        <div class="col-sm-3 text-right">
-          <h2 class="period">2019.04 ~ <br />재직 중</h2>
-        </div>
-        <div class="col-sm-9">
-          <h3 class="name">(주)운칠기삼<span> - 프론트 개발자 리드</span></h3>
-          <h4 class="info">2030 여성들 사이에서 '가장 핫한 모바일 운세 맛집'. 800만 이상이 이용하는 모바일 운세 서비스 회사</h4>
-          <ul>
-            <li>운세 서비스 앱/웹 개발 및 유지 보수</li>
-            <li>신규 프로젝트 설계 및 개발</li>
-            <li>신규 운세 서비스 마이그레이션</li>
-            <li>백오피스 기능 개발 및 유지 보수</li>
-            <li>신규 백오피스 설계 및 개발</li>
-            <li>운세 서비스 REST API 개발</li>
-            <li>AI를 활용한 인공지능 서비스 개발 및 유지 보수</li>
-            <li>팀원 관리 및 타 팀 커뮤니케이션 소통</li>
-          </ul>
-        </div>
-      </div>
-      <div class="row flex">
-        <div class="col-sm-3 text-right">
-          <h2 class="period">2018.06 ~ 2019.02</h2>
-        </div>
-        <div class="col-sm-9">
-          <h3 class="name">(주)더순<span> - 주임연구원</span></h3>
-          <h4 class="info">레몬마켓인 철거 시장에서의 철거 고객과 철거업체를 매칭하기 위한 O2O 중개 플랫폼 회사</h4>
-          <ul>
-            <li>철거 중개서비스 웹 개발</li>
-            <li>운영 어드민 웹 개발</li>
-            <li>철거업체 파트너스 전용 크로스 플랫폼(Ionic) 앱 개발</li>
-            <li>사업 계획, 서비스 기획 등 참여</li>
-          </ul>
-        </div>
-      </div>
-      <div class="row flex">
-        <div class="col-sm-3 text-right">
-          <h2 class="period">2018.03 ~ 2018.06</h2>
-        </div>
-        <div class="col-sm-9">
-          <h3 class="name">서윤소프트(주)<span> - 신입연구원</span></h3>
-          <h4 class="info">전자조달시스템 컨설팅 개발 회사</h4>
-          <ul>
-            <li>전자조달시스템 크롤링 개발</li>
-          </ul>
-        </div>
-      </div>
-    </div>
-  </div>
-  <hr class="next">
-  <div class="row mt-20">
-    <div class="col-sm-3 text-right">
-      <h1 class="title">PROJECTS</h1>
-    </div>
-  </div>
-  <div class="row project">
-    <div class="flex">
-      <div class="col-sm-3 text-right">
-        <h2 class="period">2025.04 ~ 2025.06</h2>
-      </div>
-      <div class="col-sm-9">
-        <h3 class="name">포스텔러 상담소 백오피스</h3>
-        <h4 class="info">(주)운칠기삼</h4>
-        <ul>
-          <li>다른 프론트엔드 개발자와 같이 2인이서 개발, 프론트 리드와 서버 API개발을 주도적으로 함</li>
-          <li>Next.js의 App Router를 사용하여 개발</li>
-          <li>Next.js의 middleware를 활용한 권한(Authorization)과 인증(Authentication) 구현</li>
-          <li>Antd와 tailwind를 사용하여 개발 속도를 극대화</li>
-          <li>AWS Elastic Beanstalk 배포</li>
-          <li>AI활용으로 서버쪽 개발을 빠르게 완료</li>
-        </ul>
-      </div>
-    </div>
-    <div class="flex">
-      <div class="col-sm-3 text-right">
-        <h2 class="period">2024.06 ~ 2025 <br />(진행중)</h2>
-      </div>
-      <div class="col-sm-9">
-        <h3 class="name">포스텔러 백오피스 개편</h3>
-        <h4 class="info">(주)운칠기삼</h4>
-        <ul>
-          <li>우선순위 낮은 프로젝트로 혼자서 분석, 설계, 개발, 배포를 담당</li>
-          <li>Next.js의 App Router를 사용한 첫 프로젝트</li>
-          <li>Page 중심으로 계층별 역할과 책임을 가지는 아키텍처 설계</li>
-          <li>Next.js의 middleware를 활용한 권한(Authorization)과 인증(Authentication) 추가</li>
-          <li>Antd와 tailwind를 사용하여 컴포넌트 재사용율 증가와 추가 컴포넌트 개발을 최소화</li>
-        </ul>
-      </div>
-    </div>
-    <div class="flex">
-      <div class="col-sm-3 text-right">
-        <h2 class="period">2021.09 ~ 상시</h2>
-      </div>
-      <div class="col-sm-9">
-        <h3 class="name">포스텔러 앱(한국, 일본, 영문) 기능 개선 및 고도화 작업</h3>
-        <h4 class="info">(주)운칠기삼</h4>
-        <ul>
-          <li>2025년 현재 앱 개발 담당</li>
-          <li>애자일 프로세스로 이터레이션을 통해 개발을 진행</li>
-          <li>Ionic(capacitor)로 개발되어 있으며 angular, react 둘다 사용중</li>
-          <li>앱 추가 기능 개발 및 버그 수정 및 빌드 배포</li>
-          <li>필요시 안드로이드, ios 네이티브 기능 개발</li>
-        </ul>
-      </div>
-    </div>
-    <div class="flex">
-      <div class="col-sm-3 text-right">
-        <h2 class="period">2024.01 ~ 2024.04</h2>
-      </div>
-      <div class="col-sm-9">
-        <h3 class="name">포스텔러 영문앱 개편</h3>
-        <h4 class="info">(주)운칠기삼</h4>
-        <ul>
-          <li>3인의 프론트엔드 개발자를 이끌고 요구사항 분석, 설계, 코드리뷰를 주도</li>
-          <li>디자인 시스템 개선 및 프로젝트에 적용하여 컴포넌트를 빠르게 구현</li>
-          <li>Ionic(Capacitor) React를 사용하여 크로스플랫폼 개발</li>
-          <li>Angular의 DI, Module 기능을 구현해 React와 같이 사용할 수 있도록 구현</li>
-          <li>Feature 단위 개발과 Git Flow 전략을 활용하여 충돌을 최소화</li>
-        </ul>
-      </div>
-    </div>
-    <div class="flex">
-      <div class="col-sm-3 text-right">
-        <h2 class="period">2023.10 ~ 2024.01</h2>
-      </div>
-      <div class="col-sm-9">
-        <h3 class="name">포스텔러 영문 Free-Birth-Chart 웹페이지 개발</h3>
-        <h4 class="info">(주)운칠기삼</h4>
-        <ul>
-          <li>혼자서 분석, 설계, 개발, 배포를 담당</li>
-          <li>React를 사용한 바이럴을 위한 영문 웹페이지</li>
-          <li>Zustand, Context API, React Query를 적절하게 활용하여 데이터 및 상태 관리</li>
-          <li>디자인 시스템을 적용하여 일관된 UI/UX 구성</li>
-          <li>React-konva를 활용한 네이탈 차트 구현</li>
-          <li>공통 컴포넌트를 monorepo로 구성하여 추후 다른 프로젝트에 사용할 수 있게 패키지화 하여 github에 배포</li>
-          <li>Page 단위 개발로 빠른 개발 완료</li>
-          <li>리팩토링을 위한 Cypress 기반 E2E 테스트를 작성</li>
-          <li>AWS CloudFront 배포</li>
-        </ul>
-      </div>
-    </div>
-    <div class="flex">
-      <div class="col-sm-3 text-right">
-        <h2 class="period">2023.04 ~ 2023.09</h2>
-      </div>
-      <div class="col-sm-9">
-        <h3 class="name">포스텔러 AI</h3>
-        <h4 class="info">(주)운칠기삼</h4>
-        <ul>
-          <li>혼자서 개발하다가, 대표님과 같이 소통하여 개발</li>
-          <li>Angular를 사용하여 웹 사이트 구축 및 개발</li>
-          <li>앱내 웹뷰로도 활용하기에 페이지 뒤로가기 막는 기능등, 앱 내 추가 기능들 추가</li>
-          <li>PixiJS를 활용한 애니메이션 구현</li>
-          <li>NestJS를 사용하여 서버 구축 및 개발</li>
-          <li>WebSocket을 활용한 AI 연동과 실시간 채팅 개발</li>
-          <li>커스텀 스크립트 기능 개발</li>
-          <li>Sentry 도입과 slack알림을 연동하여 에러를 쉽게 파악하고 수정</li>
-          <li>AWS Elastic Beanstalk, CloudFront 배포</li>
-        </ul>
-      </div>
-    </div>
-    <div class="flex next">
-      <div class="col-sm-3 text-right">
-        <h2 class="period">2022.08 ~ 2023.03</h2>
-      </div>
-      <div class="col-sm-9">
-        <h3 class="name">포스텔러 영문앱 마이그레이션 및 디자인 시스템 컴포넌트 개발</h3>
-        <h4 class="info">(주)운칠기삼</h4>
-        <ul>
-          <li>4인 프론트엔드 개발</li>
-          <li>기존 Ionic Angular에서 작업된 앱을 Ionic React로 마이그레이션</li>
-          <li>다른 React 프로젝트의 다양한 패턴과 코드 분석</li>
-          <li>도메인별 Feature 개발을 도입해 각 기능을 독립적이고 재사용 가능한 방식으로 설계 및 개발</li>
-          <li>Atomic 디자인 시스템의 Atom 컴포넌트 개발 서포트</li>
-          <li>디자인 시스템에 대한 Molecule, Organism  컴포넌트 개발</li>
-        </ul>
-      </div>
-    </div>
-    <div class="flex">
-      <div class="col-sm-3 text-right">
-        <h2 class="period">2022.04 ~ 2022.07</h2>
-      </div>
-      <div class="col-sm-9">
-        <h3 class="name">포스텔러 만세력 웹페이지</h3>
-        <h4 class="info">(주)운칠기삼</h4>
-        <ul>
-          <li>혼자서 처음으로 React 요구사항 분석, 설계, 개발, 배포</li>
-          <li>Material UI를 활용하여 컴포넌트 개발 최소화</li>
-          <li>Recoil, Context API, React Query를 적절하게 사용하여 상태 및 데이터 관리</li>
-          <li>Firebase를 이용해 OAuth2 인증 구현</li>
-          <li>CRA에서 Vite로 마이그레이션</li>
-          <li>공통 컴포넌트를 monorepo로 구성하여 추후 다른 프로젝트에 사용할 수 있게 패키지화 하여 github에 배포</li>
-          <li>AWS CloudFront 배포</li>
-        </ul>
-      </div>
-    </div>
-    <div class="flex">
-      <div class="col-sm-3 text-right">
-        <h2 class="period">2021.06 ~ 2021.08</h2>
-      </div>
-      <div class="col-sm-9">
-        <h3 class="name">포스텔러 영문앱 개발 및 출시</h3>
-        <h4 class="info">(주)운칠기삼</h4>
-        <ul>
-          <li>4인이서 프론트엔드 개발</li>
-          <li>ionic(angular)로된 크로스플랫폼 앱을 다른국가의 버전으로 출시</li>
-          <li>다국어화(i18n) 적용하여 한국, 일본, 영문을 동일한 컴포넌트로 개발</li>
-          <li>주요 컴포넌트 개발</li>
-          <li>앱 빌드 및 배포 환경 구축</li>
-        </ul>
-      </div>
-    </div>
-    <div class="flex">
-      <div class="col-sm-3 text-right">
-        <h2 class="period">2021.03 ~ 2021.05</h2>
-      </div>
-      <div class="col-sm-9">
-        <h3 class="name">포스텔러 한국, 일본 웹사이트 개편</h3>
-        <h4 class="info">(주)운칠기삼</h4>
-        <ul>
-          <li>4인이서 프론트엔드 개발</li>
-          <li>첫 프론트엔드 개발과 동시에 React 프로젝트 개발</li>
-          <li>Material UI를 활용한 컴포넌트 개발</li>
-          <li>Recoil을 활용한 상태 관리</li>
-          <li>AWS CloudFront 배포</li>
-        </ul>
-      </div>
-    </div>
-    <div class="flex next">
-      <div class="col-sm-3 text-right">
-        <h2 class="period">2020.06 ~ 2020.08</h2>
-      </div>
-      <div class="col-sm-9">
-        <h3 class="name">Ionic을 이용한 하이브리드 앱 제작</h3>
-        <h4 class="info">철거 파트너스를 위한 파트너스 전용앱</h4>
-        <ul>
-          <li>Ionic(Angular) 프레임워크를 사용하여 크로스플랫폼(하이브리드) 앱 제작</li>
-          <li>푸시 알림 기능 적용</li>
-          <li>인앱 결제 시스템 구현</li>
-          <li>android(2회), ios 빌드 및 배포</li>
-          <li>API 개발</li>
-        </ul>
-      </div>
-    </div>
-    <div class="flex">
-      <div class="col-sm-3 text-right">
-        <h2 class="period">2019.04 ~ 2020.12</h2>
-      </div>
-      <div class="col-sm-9">
-        <h3 class="name">운세서비스 REST API 개발</h3>
-        <h4 class="info">(주)운칠기삼</h4>
-        <ul>
-          <li>Spring Boot 기반의 REST API 개발</li>
-          <li>Mysql DB 테이블 설계</li>
-          <li>Spring Data JPA 사용</li>
-          <li>Swagger 연동</li>
-          <li>리팩토링을 위한 E2E 테스트</li>
-        </ul>
-      </div>
-    </div>
-    <div class="flex">
-      <div class="col-sm-3 text-right">
-        <h2 class="period">2019.04 ~ 2020.04</h2>
-      </div>
-      <div class="col-sm-9">
-        <h3 class="name">운세서비스 백오피스 개발 및 유지보수</h3>
-        <h4 class="info">(주)운칠기삼</h4>
-        <ul>
-          <li>Angular, Express.js 기반의 기능 개발 및 유지 보수</li>
-          <li>레거시 비즈니스 로직, 쿼리등 리팩토링</li>
-          <li>레거시한 여러 라이브러리 버전 마이그레이션 작업</li>
-          <li>프론트, 백엔드 통합 배포 간소화 작업</li>
-        </ul>
-      </div>
-    </div>
-    <div class="flex">
-      <div class="col-sm-3 text-right">
-        <h2 class="period">2019.04 ~ 2020.04</h2>
-      </div>
-      <div class="col-sm-9">
-        <h3 class="name">운세서비스 웹페이지</h3>
-        <h4 class="info">(주)운칠기삼</h4>
-        <ul>
-          <li>Vue.js(2.7)를 통한 웹 개발</li>
-          <li>Vuetify 컴포넌트 개발</li>
-          <li>레거시 코드 리팩토링</li>
-          <li>SSR 적용</li>
-          <li>다국어화(i18n) 적용</li>
-        </ul>
-      </div>
-    </div>
-    <div class="flex">
-      <div class="col-sm-3 text-right">
-        <h2 class="period">2018.07 ~ 2018.12</h2>
-      </div>
-      <div class="col-sm-9">
-        <h3 class="name">철거중개서비스 웹 + 앱</h3>
-        <h4 class="info">(주)더순</h4>
-        <ul>
-          <li>플랫폼 서비스 기획 및 설계</li>
-          <li>DB 테이블 설계 및 서버 구축 및 Rest API 개발</li>
-          <li>백오피스 구축</li>
-          <li>결제 기능(Xpay)</li>
-          <li>안드로이드 앱 빌드 및 배포</li>
-          <li>정부 과제(1.5억) 수행</li>
-        </ul>
-      </div>
-    </div>
-    <div class="flex">
-      <div class="col-sm-3 text-right">
-        <h2 class="period">2018.03 ~ 2018.06</h2>
-      </div>
-      <div class="col-sm-9">
-        <h3 class="name">전자조달시스템 크롤링</h3>
-        <h4 class="info">(주)서윤소프트</h4>
-        <ul>
-          <li>JAVA Batch를 활용한 크롤링 어플리케이션 개발</li>
-          <li>전자조달시스템 공고, 개찰데이터 수집 및 가공</li>
-        </ul>
-      </div>
-    </div>
-  </div>
-  <hr>
-  <div class="row mt-20">
-    <div class="col-sm-3 text-right">
-      <h1 class="title">EDUCATION</h1>
-    </div>
-  </div>
-  <div class="row flex">
-    <div class="col-sm-3 text-right">
-      <h2 class="period">2010.03 ~ 2018.08</h2>
-    </div>
-    <div class="col-sm-9">
-      <h3 class="name">학점은행제 멀티미디어공학 학사</h3>
-      <h4 class="info">게임 소프트웨어학과 자퇴후 멀티미디어공학부 학사취득</h4>
-    </div>
-  </div>
-  <div class="row flex">
-    <div class="col-sm-3 text-right">
-      <h2 class="period">2017.08 ~ 2018.02</h2>
-    </div>
-    <div class="col-sm-9">
-      <h3 class="name">국비지원교육 - 비트교육센터</h3>
-      <h4 class="info">자바의정석 저자 '남궁성' 강사님 교육 수료</h4>
-    </div>
-  </div>
-  <hr>
-  <div class="row buttons">
-    <div class="col-sm-6 col-xs-12">
-      <a href="mailto:beam307@naver.com" class="btn btn-lg btn-block btn-first link" target="_blank">메일보내기</a>
-    </div>
-  </div>
-</div>
-<div class="footer container-fluid">
-  <p class="copyright">
-    Last Modified at 2025.03.18.<br>Thank you for visiting my resume.
-  </p>
-  <a class="link-github" href="https://github.com/beam307" target="_blank">
-    <span class="sr-only">github</span>
-  </a>
-</div>
+  </footer>
 </body>
 </html>
